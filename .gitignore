@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# runtime data
+backend/data/uploads/
+backend/data/app.db*
+backend/data/dataset.json
+backend/data/*.log
+backend/data/raw_kodak/
+backend/data/raw_sipi/
+
+# node
+node_modules/
+frontend/dist/
+
+# env / os
+.env
+.DS_Store
